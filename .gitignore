@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Project specific
+.gemini/
+brain/
+implementation_plan.md
+walkthrough.md
+task.md
+temp_model_a/
+model_B/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+# FSBI Model Dependencies
+torch
+torchvision
+Pillow
+
+# PRNU Model Dependencies
+opencv-python
+numpy
+tqdm
+scikit-learn
+matplotlib
+seaborn
+scipy
+PyWavelets
+joblib
